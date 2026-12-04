@@ -23,7 +23,7 @@ Here's a quick start guide to adding username + password login to a Convex appli
 Install the package.
 
 ```sh
-npm i @convex-dev/auth
+bun add @convex-dev/auth
 ```
 
 Register the required Convex Auth components in `convex/convex.config.ts`.
@@ -43,7 +43,7 @@ app.use(authUsername);
 export default app;
 ```
 
-Run `npx convex dev` to generate the code for the components in
+Run `bunx convex dev` to generate the code for the components in
 `convex/_generated`. Keep it running while you add the files below.
 
 Create `convex/auth.config.ts`. This file tells your deployment to accept the
